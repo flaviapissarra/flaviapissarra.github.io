@@ -22,43 +22,50 @@
   
   {
     "lang":"Italian",
-    "level":"Elementary, CEFR A2",
+    "level":"Elementary - CEFR A2 - Beginner",
     "icon":"🇮🇹",
     "details":" "
   },
   
   {
     "lang":"Japanese",
-    "level":"Elementary, JLPT N5",
+    "level":"Elementary - JLPT N5 - Beginner",
     "icon":"🇯🇵",
     "details":" "
   },
 
   {
     "lang":"Korean",
-    "level":"Elementary/Learning, TOPIK I-1",
+    "level":"Elementary - TOPIK I - Beginner",
     "icon":"🇰🇷",
     "details":" "
   },
   
   {
     "lang":"Mandarin Chinese",
-    "level":"Elementary/Learning, HSK-1",
+    "level":"Elementary - HSK-1 - Beginner",
     "icon":"🇨🇳",
     "details":" "
   },
   
   {
     "lang":"Python",
-    "level":"Elementary/Learning",
+    "level":"Elementary",
     "icon":"🐍",
     "details":" "
   },
   
   {
     "lang":"SQL",
-    "level":"Elementary/Learning",
+    "level":"Elementary",
     "icon":"🛢️",
+    "details":" "
+  },
+  
+  {
+    "lang":"C",
+    "level":"Elementary",
+    "icon":"🇨",
     "details":" "
   }
 ]
